@@ -1,433 +1,684 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The HEJJE Run Club</title>
-    <link rel="icon" href="images/logo.png" type="image/x-icon">   
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The HEJJE Run Club — A way of life, any age, any pace. Structured running, strength training, and mindful recovery guided by a UESCA Certified Running Coach.">
+  <title>The HEJJE Run Club — A Way of Life, Any Age, Any Pace</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Stack+Sans+Notch:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="navbar navbar-expand-xl fixed-top custom-navbar">
-        <div class="container-fluid">
-            <a class="navbar-brand d-flex align-items-center" href="#">
-                <img src="images/logo.png" alt="The HEJJE Run Club Logo" class="logo-img">
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="site-container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="The HEJJE Run Club Home">
+        <img src="images/logo.png" alt="The HEJJE Run Club Logo" class="brand-logo">
+        <span>
+          <span class="brand-name">The HEJJE Run Club</span>
+          <span class="brand-tagline">From First Step to Forever</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-item-link active" aria-current="page">Home</a></li>
+          <li><a href="about-us.html" class="nav-item-link">About</a></li>
+          <li><a href="#runs-and-coffee" class="nav-item-link">Runs &amp; Coffee</a></li>
+          <li><a href="https://wa.me/919980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" rel="noopener noreferrer" class="nav-item-link">Contact</a></li>
+        </ul>
+        <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-dark">Register</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="nav-drawer" id="mobile-menu">
+      <ul class="nav-drawer-list">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about-us.html">About</a></li>
+        <li><a href="#runs-and-coffee">Runs &amp; Coffee</a></li>
+        <li><a href="https://wa.me/919980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" rel="noopener noreferrer">Contact</a></li>
+      </ul>
+      <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-primary" style="width: 100%;">Register</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-home">
+      <div class="site-container hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            <span>UESCA Certified Running Coaching</span>
+          </div>
+          <h1 class="hero-title">A WAY OF LIFE,<br>ANY AGE, ANY PACE.</h1>
+          <p class="hero-subtitle">
+            Footsteps shared for life. Structured running, strength conditioning, and mindful recovery designed for sustainable progress—from your very first walk to full marathon finishes.
+          </p>
+          <div class="hero-actions">
+            <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-primary">Join now.</a>
+            <a href="#train" class="btn-hejje btn-hejje-outline-light">Learn more.</a>
+          </div>
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <strong>Walk to 42.2K</strong>
+              <span>All distances &amp; paces</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>3-Phase Cycles</strong>
+              <span>Base, build &amp; taper</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>Inclusive Tribe</strong>
+              <span>Weekend group runs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="images/runner.jpg" alt="Runner training with The HEJJE Run Club">
+          </div>
+          <div class="hero-caption-badge">
+            <span>The HEJJE Run Club</span>
+            <span>Every step matters</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Hejje Section -->
+    <section class="section-block bg-cream" id="why-hejje">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Philosophy</span>
+            <h2 class="section-heading">Why Hejje</h2>
+          </div>
+          <p class="section-lead">
+            A balanced approach to endurance that respects your body, builds resilience, and turns movement into a lifelong habit.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-item">
+            <span class="pillar-index">01</span>
+            <div class="pillar-icon"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></div>
+            <h3 class="pillar-title">Structured Training</h3>
+            <p class="pillar-desc">Structured strength, training and mindful recovery — not just about miles.</p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">02</span>
+            <div class="pillar-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+            <h3 class="pillar-title">Inclusive Tribe</h3>
+            <p class="pillar-desc">Movement-focused tribe for all ages and paces — shared stories, shared runs.</p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">03</span>
+            <div class="pillar-icon"><i class="fa-solid fa-person-running" aria-hidden="true"></i></div>
+            <h3 class="pillar-title">Sustainable Growth</h3>
+            <p class="pillar-desc">Build sustainable fitness and grow stronger — one hejje at a time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Manifesto Banner -->
+    <section class="manifesto-banner" aria-label="Club Manifesto">
+      <div class="site-container">
+        <div class="manifesto-content">
+          <span class="eyebrow">Our Community</span>
+          <h2 class="manifesto-quote">
+            “HEJJE is not just a run club — it's footsteps shared for life. For those who believe every step matters, at any age, at any pace”
+          </h2>
+          <a href="about-us.html" class="btn-hejje btn-hejje-primary">About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who Can Join Section -->
+    <section class="section-block bg-olive" id="who-can-join">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Open to Everyone</span>
+            <h2 class="section-heading">Who Can Join?</h2>
+          </div>
+          <p class="section-lead">
+            Whether you are taking your first intentional steps or refining race-day execution, your training meets you where you are.
+          </p>
+        </div>
+
+        <div class="join-layout">
+          <div class="cohort-grid">
+            <article class="cohort-card">
+              <div class="cohort-card-header">
+                <h3 class="cohort-title">Walkers</h3>
+                <img src="images/drop.png" alt="" aria-hidden="true" class="cohort-mark">
+              </div>
+              <p class="cohort-desc">Building consistency &amp; discipline — one step at a time.</p>
+            </article>
+
+            <article class="cohort-card">
+              <div class="cohort-card-header">
+                <h3 class="cohort-title">Joggers &amp; Runners</h3>
+                <img src="images/drop.png" alt="" aria-hidden="true" class="cohort-mark">
+              </div>
+              <p class="cohort-desc">Preparing for 5K, 10K, Half Marathon or Marathon.</p>
+            </article>
+
+            <article class="cohort-card">
+              <div class="cohort-card-header">
+                <h3 class="cohort-title">Fitness Enthusiasts</h3>
+                <img src="images/drop.png" alt="" aria-hidden="true" class="cohort-mark">
+              </div>
+              <p class="cohort-desc">Focus on strength, stamina &amp; injury prevention.</p>
+            </article>
+
+            <article class="cohort-card">
+              <div class="cohort-card-header">
+                <h3 class="cohort-title">Experienced Runners</h3>
+                <img src="images/drop.png" alt="" aria-hidden="true" class="cohort-mark">
+              </div>
+              <p class="cohort-desc">Sharpen race performance &amp; achieve new goals.</p>
+            </article>
+          </div>
+
+          <div class="join-photo-frame">
+            <img src="images/join-us.jpg" alt="HEJJE Run Club members together after a morning run">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Distances We Train For Section -->
+    <section class="section-block bg-ivory" id="distances">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Goal Pathways</span>
+            <h2 class="section-heading">Distances we train for</h2>
+          </div>
+          <p class="section-lead">
+            Progressive training blocks tailored to your current aerobic base and target distance.
+          </p>
+        </div>
+
+        <div class="distances-layout">
+          <div class="distances-visual">
+            <img src="images/runner.jpg" alt="Runner in stride during endurance training">
+          </div>
+
+          <div class="distances-list">
+            <div class="distance-row">
+              <h3 class="distance-name">Walk/Jog Wellness</h3>
+              <p class="distance-detail">Structured plans for beginners to start their movement journey.</p>
+            </div>
+            <div class="distance-row">
+              <h3 class="distance-name">5K</h3>
+              <p class="distance-detail">Build endurance and consistency to complete your first 5K.</p>
+            </div>
+            <div class="distance-row">
+              <h3 class="distance-name">10K</h3>
+              <p class="distance-detail">Transition from casual jogger to confident runner.</p>
+            </div>
+            <div class="distance-row">
+              <h3 class="distance-name">Half Marathon</h3>
+              <p class="distance-detail">Structured strength and mileage for 21.1 KM success.</p>
+            </div>
+            <div class="distance-row">
+              <h3 class="distance-name">Full Marathon</h3>
+              <p class="distance-detail">Comprehensive plans to help you conquer 42.195 KM sustainably.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UESCA Certification Section -->
+    <section class="section-block bg-olive" aria-labelledby="cert-heading">
+      <div class="site-container">
+        <div class="credential-band">
+          <div class="credential-badge">
+            <img src="images/uesca.png" alt="UESCA Certified Running Coach Logo">
+          </div>
+          <div class="credential-body">
+            <span class="eyebrow">Evidence-Based Guidance</span>
+            <h2 id="cert-heading">UESCA Certified Running Coach</h2>
+            <p>
+              Every HEJJE training plan is guided by a <strong>UESCA Certified Running Coach</strong> — bringing evidence-based training methods, personalized guidance, and safe progression to every runner.
+            </p>
+          </div>
+          <div>
+            <a href="https://uesca.com/coach-directory/entry/8671/" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Structure Section -->
+    <section class="section-block bg-cream" id="train">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Methodology</span>
+            <h2 class="section-heading">Training Structure</h2>
+          </div>
+          <p class="section-lead">
+            A repeatable weekly rhythm paired with periodized training cycles to balance stimulus and recovery.
+          </p>
+        </div>
+
+        <div class="tabs-header" role="tablist" aria-label="Training Structure Views">
+          <button class="tab-trigger" role="tab" id="tab-weekly" aria-selected="true" aria-controls="panel-weekly" type="button">
+            Weekly Structure
+          </button>
+          <button class="tab-trigger" role="tab" id="tab-cycle" aria-selected="false" aria-controls="panel-cycle" type="button">
+            3-Phase Training Cycle
+          </button>
+        </div>
+
+        <div class="tab-panel is-active" id="panel-weekly" role="tabpanel" aria-labelledby="tab-weekly">
+          <h3 class="panel-heading">Weekly Structure</h3>
+          <p class="panel-intro">Each week balances running intensity, foundational strength, and active recovery.</p>
+          <ul class="schedule-list">
+            <li>
+              <span class="schedule-day">Mon</span>
+              <span>Easy walk/run or Threshold Run</span>
+            </li>
+            <li>
+              <span class="schedule-day">Tue, Thu, Fri</span>
+              <span>Strength training (3 sessions/week)</span>
+            </li>
+            <li>
+              <span class="schedule-day">Wed</span>
+              <span>Intervals / Speed workouts</span>
+            </li>
+            <li>
+              <span class="schedule-day">Sat</span>
+              <span>Long run (key endurance builder)</span>
+            </li>
+            <li>
+              <span class="schedule-day">Sun</span>
+              <span>Recovery, mobility, swimming/cycling, yoga or break day</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-cycle" role="tabpanel" aria-labelledby="tab-cycle">
+          <h3 class="panel-heading">3-Phase Training Cycle</h3>
+          <p class="panel-intro">We train with purpose, not pressure. Each program follows a 3-phase cycle:</p>
+          <div class="phase-grid">
+            <div class="phase-box">
+              <span class="phase-num">Phase 01</span>
+              <h4>Base Building</h4>
+              <p>Endurance, aerobic strength, injury resistance</p>
+            </div>
+            <div class="phase-box">
+              <span class="phase-num">Phase 02</span>
+              <h4>Intensification</h4>
+              <p>Speed, intervals, fartlek, long runs</p>
+            </div>
+            <div class="phase-box">
+              <span class="phase-num">Phase 03</span>
+              <h4>Tapering</h4>
+              <p>Recovery, freshness, race readiness</p>
+            </div>
+          </div>
+          <p class="panel-footnote">
+            Every cycle ends with a <em>fun workout</em> (props, ladders, cones) to celebrate progress.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Steps Section -->
+    <section class="section-block bg-olive-deep" id="next-steps">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Onboarding</span>
+            <h2 class="section-heading">Next Steps</h2>
+          </div>
+          <p class="section-lead">
+            Here’s how to get started with <strong>The HEJJE Run Club</strong>
+          </p>
+        </div>
+
+        <div class="steps-track">
+          <div class="step-node">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Fill the Form</h3>
+            <p class="step-desc">Complete registration</p>
+          </div>
+
+          <div class="step-node">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Talk to Coach</h3>
+            <p class="step-desc">Finalize your plan &amp; structure</p>
+          </div>
+
+          <div class="step-node">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Join the Group</h3>
+            <p class="step-desc">Get added to the HEJJE WhatsApp</p>
+          </div>
+
+          <div class="step-node">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Weekly Schedule</h3>
+            <p class="step-desc">Receive weekly training</p>
+          </div>
+
+          <div class="step-node">
+            <span class="step-num">05</span>
+            <h3 class="step-title">Join Runs</h3>
+            <p class="step-desc">Weekend runs &amp; tribe sessions</p>
+          </div>
+        </div>
+
+        <div>
+          <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-primary">Join Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Options Section -->
+    <section class="section-block bg-ivory" id="programs">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Membership</span>
+            <h2 class="section-heading">Program Options</h2>
+          </div>
+          <p class="section-lead">
+            We offer <strong>3 formats</strong> based on your goals:
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-tier">
+            <div class="program-tier-top">
+              <img src="images/tribe.png" alt="" aria-hidden="true" class="program-tier-icon">
+              <span class="program-duration-tag">3 Months</span>
+            </div>
+            <h3 class="program-name">Event-based Training</h3>
+            <p class="program-summary">
+              Prepare for <strong>10K</strong> or <strong>Half Marathon</strong> events with structured short-term programs that build pace, strength &amp; race confidence.
+            </p>
+            <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="program-link">
+              <span>Enquire about 3-month plan</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
+          </article>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+          <article class="program-tier">
+            <div class="program-tier-top">
+              <img src="images/semi.png" alt="" aria-hidden="true" class="program-tier-icon">
+              <span class="program-duration-tag">6 Months</span>
+            </div>
+            <h3 class="program-name">Semi-Annual Plan</h3>
+            <p class="program-summary">
+              Focus on <strong>steady growth</strong> &amp; consistent performance. Ideal for runners who want progress with balance between strength &amp; endurance.
+            </p>
+            <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="program-link">
+              <span>Enquire about 6-month plan</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <article class="program-tier">
+            <div class="program-tier-top">
+              <img src="images/full.png" alt="" aria-hidden="true" class="program-tier-icon">
+              <span class="program-duration-tag">12 Months</span>
+            </div>
+            <h3 class="program-name">Annual Wellness</h3>
+            <p class="program-summary">
+              Build <strong>long-term fitness</strong> &amp; running lifestyle — sustainable habits, strength, and tribe for holistic well-being.
+            </p>
+            <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer" class="program-link">
+              <span>Enquire about 12-month plan</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-block bg-paper" id="faq">
+      <div class="site-container faq-layout">
+        <div>
+          <span class="eyebrow"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Common Questions</span>
+          <h2 class="section-heading">Frequently Asked Questions</h2>
+          <p class="section-lead">
+            Have more questions before getting started? Reach out directly on WhatsApp and speak with Coach Shiva.
+          </p>
+          <div style="margin-top: 1.75rem;">
+            <a href="https://wa.me/919980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" rel="noopener noreferrer" class="btn-hejje btn-hejje-outline-dark">
+              Message on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-entry">
+            <button class="faq-btn" type="button" aria-expanded="true" aria-controls="faq-ans-1">
+              <span>Do I need to be an experienced runner?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-ans-1">
+              Not at all! HEJJE welcomes all — from first-time walkers to seasoned marathoners. We start from your current level and build gradually.
+            </div>
+          </div>
+
+          <div class="faq-entry">
+            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-ans-2">
+              <span>How are the training plans shared?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-ans-2" hidden>
+              Weekly schedules and strength routines are shared directly on our WhatsApp group, along with guidance and check-ins.
+            </div>
+          </div>
+
+          <div class="faq-entry">
+            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-ans-3">
+              <span>Where do the runs take place?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-ans-3" hidden>
+              Group runs are usually held at scenic, safe routes across the city — mostly early mornings on weekends.
+            </div>
+          </div>
+
+          <div class="faq-entry">
+            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-ans-4">
+              <span>Is there a membership fee?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-ans-4" hidden>
+              Yes, based on your chosen program format (3, 6, or 12 months). You’ll get all details during your initial coach discussion.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Runs & Coffee + Tribe Gallery Section -->
+    <section class="section-block bg-cream" id="runs-and-coffee">
+      <div class="site-container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Post-Run Ritual</span>
+            <h2 class="section-heading">Runs &amp; Coffee</h2>
+          </div>
+          <p class="section-lead">
+            The cool-down doesn’t end when the Garmin stops. Every Wednesday and Saturday morning, the real conversations happen over warm cups together.
+          </p>
+        </div>
+
+        <div class="coffee-layout">
+          <div class="coffee-story">
+            <p>
+              If there is one universal truth at <strong>The HEJJE Run Club</strong>, it’s that we love our coffee almost as much as our miles. After Wednesday speed intervals and Saturday long runs, almost every single one of us gathers around for our sacred <strong>1.5 cups of coffee</strong>.
+            </p>
+            <p>
+              And if you stick around long enough, you’ll witness the classic HEJJE palate evolution—a slow, natural progression that happens one post-run morning at a time:
+            </p>
+
+            <div class="coffee-progression" aria-label="The HEJJE Coffee Progression">
+              <div class="coffee-stage">
+                <span class="coffee-stage-step">Stage 01</span>
+                <h4>With Sugar</h4>
+                <p>Your first few mornings—sweet, comforting, and well-earned after the miles.</p>
+              </div>
+              <div class="coffee-stage">
+                <span class="coffee-stage-step">Stage 02</span>
+                <h4>No Sugar</h4>
+                <p>A few weeks in, the pace picks up and the sugar quietly drops out of the cup.</p>
+              </div>
+              <div class="coffee-stage">
+                <span class="coffee-stage-step">Stage 03</span>
+                <h4>Pure Black</h4>
+                <p>Before you know it, you’re sipping straight black coffee like a seasoned regular.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="coffee-ritual-card" aria-label="Coffee Ritual Highlights">
+            <div class="coffee-stat">
+              <span class="coffee-stat-value">1.5 Cups</span>
+              <span class="coffee-stat-label">The unspoken Wednesday &amp; Saturday club standard</span>
+            </div>
+            <ul class="coffee-notes">
+              <li><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span><strong>Wednesdays:</strong> Post-interval catch-ups &amp; pace debriefs</span></li>
+              <li><i class="fa-solid fa-sun" aria-hidden="true"></i> <span><strong>Saturdays:</strong> Slow long-run cooldowns, stories &amp; laughs</span></li>
+              <li><i class="fa-solid fa-users" aria-hidden="true"></i> <span><strong>Everyone stays:</strong> Walkers, 5K beginners &amp; marathoners at one table</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- Wall Gallery (Original Photo Sizes, No Explanations) -->
+        <div class="tribe-gallery-wrap">
+          <div class="gallery-wall" id="tribe-gallery">
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-11-28-11-12-35.jpg" alt="" loading="lazy">
             </button>
 
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav ms-auto me-lg-5"> <a class="nav-link active" href="#">Home</a>
-                    <a class="nav-link" href="about-us.html">About</a>
-                    <a class="nav-link" href="https://wa.me/9980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank">Contact</a>
-                </div>
-                <a href="#" class="btn btn-register d-lg-block">Register</a>
-            </div>
-        </div>
-    </nav>
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-11-25-08-48-58.jpg" alt="" loading="lazy">
+            </button>
 
-    <header class="hero-section text-white d-flex flex-column justify-content-center align-items-center">
-        <i class="fas fa-stopwatch icon-watch" data-speed="-1" aria-hidden="true"></i>
-        <i class="fas fa-running icon-runner" data-speed="1" aria-hidden="true"></i>
-        <i class="fas fa-bottle-water icon-bottle" data-speed="0.5" aria-hidden="true"></i>
-        <i class="fas fa-shoe-prints icon-shoe" data-speed="-0.7" aria-hidden="true"></i>
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-11-21-10-36-16.jpg" alt="" loading="lazy">
+            </button>
 
-        <div class="container text-center">
-            <h1 class="hero-headline my-5">A WAY OF LIFE,<br>ANY AGE, ANY PACE.</h1>
-            
-            <div class="cta-buttons">
-                <button class="btn btn-cta-primary me-3"><a href="https://forms.gle/jdA9u114ZN38GYMt8" style="text-decoration: none; color: white;">Join now.</a></button>
-                <button class="btn btn-cta-secondary"><a href="#train" style="text-decoration: none; color: #4A5540;">Learn more.</a></button>
-            </div>
-        </div>
-    </header>
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-11-14-09-47-45.jpg" alt="" loading="lazy">
+            </button>
 
-    <section class="why-hejje-section py-5">
-  <div class="container text-center">
-    <h1 class="section-title mb-5">
-      Why Hejje 
-      <i class="fa-solid fa-shoe-prints text-dark align-middle ms-2"></i>
-    </h1>
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-11-09-09-47-55.jpg" alt="" loading="lazy">
+            </button>
 
-    <div class="row g-4 justify-content-center">
-      <!-- Card 1 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="feature-card p-5 rounded-4 shadow-lg h-100">
-          <div class="icon-wrapper mb-4">
-            <i class="fa-solid fa-dumbbell animate-icon"></i>
-          </div>
-          <h4 class="fw-bold mb-3">Structured Training</h4>
-          <p>Structured strength, training and mindful recovery — not just about miles.</p>
-        </div>
-      </div>
+            <button type="button" class="wall-tile" aria-label="View photo">
+              <img src="hejjephotos/PHOTO-2026-09-23-09-40-08.jpg" alt="" loading="lazy">
+            </button>
 
-      <!-- Card 2 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="feature-card p-5 rounded-4 shadow-lg h-100">
-          <div class="icon-wrapper mb-4">
-            <i class="fa-solid fa-people-group animate-icon"></i>
-          </div>
-          <h4 class="fw-bold mb-3">Inclusive Tribe</h4>
-          <p>Movement-focused tribe for all ages and paces — shared stories, shared runs.</p>
-        </div>
-      </div>
+            <!-- Extra photos revealed on expand -->
+            <button type="button" class="wall-tile is-extra" aria-label="View photo" hidden>
+              <img src="hejjephotos/PHOTO-2026-09-23-08-42-22.jpg" alt="" loading="lazy">
+            </button>
 
-      <!-- Card 3 -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="feature-card p-5 rounded-4 shadow-lg h-100">
-          <div class="icon-wrapper mb-4">
-            <i class="fa-solid fa-person-running animate-icon"></i>
-          </div>
-          <h4 class="fw-bold mb-3">Sustainable Growth</h4>
-          <p>Build sustainable fitness and grow stronger — one hejje at a time.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-    <!-- START: ABOUT HERO SECTION -->
-<section class="about-hero-section d-flex flex-column justify-content-center align-items-center text-center">
-  <div class="overlay"></div>
-  <div class="content">
-    <h3 class="about-hero-title">“HEJJE is not just a run club — it's footsteps shared for life. For those who believe every step matters, at any age, at any pace”</h1>
-    <a href="about-us.html" class="about-us btn btn-cta-primary mt-4">About Us</a>
-  </div>
-</section>
-<!-- END: ABOUT HERO SECTION -->
- <!-- START: WHO CAN JOIN SECTION -->
-<section class="who-join-section py-5">
-  <div class="container text-center">
-    <h1 class="section-title mb-5">
-      Who Can Join? <i class="fa-solid fa-shoe-prints text-dark ms-2"></i>
-    </h1>
+            <button type="button" class="wall-tile is-extra" aria-label="View photo" hidden>
+              <img src="hejjephotos/PHOTO-2026-07-04-09-19-57.jpg" alt="" loading="lazy">
+            </button>
 
-    <div class="row justify-content-center align-items-center g-4">
-      <!-- Left Column: Cards -->
-      <div class="col-12 col-lg-7">
-        <div class="row g-4">
-          <!-- Card 1 -->
-          <div class="col-6 col-md-6">
-            <div class="join-card">
-              <div class="card-front">Walkers <img src="images/drop.png" alt="" style="height: 20px;"></div>
-              <div class="card-back">
-                <p class="walkers">Building consistency & discipline — one step at a time.</p>
-              </div>
-            </div>
+            <button type="button" class="wall-tile is-extra" aria-label="View photo" hidden>
+              <img src="hejjephotos/PHOTO-2026-11-07-09-52-37.jpg" alt="" loading="lazy">
+            </button>
+
+            <button type="button" class="wall-tile is-extra" aria-label="View photo" hidden>
+              <img src="hejjephotos/PHOTO-2026-11-28-11-12-34.jpg" alt="" loading="lazy">
+            </button>
           </div>
 
-          <!-- Card 2 -->
-          <div class="col-6 col-md-6">
-            <div class="join-card">
-              <div class="card-front">Joggers & Runners <img src="images/drop.png" alt="" style="height: 20px;"></div>
-              <div class="card-back">
-                <p>Preparing for 5K, 10K, Half Marathon or Marathon.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="col-6 col-md-6">
-            <div class="join-card">
-              <div class="card-front">Fitness Enthusiasts <img src="images/drop.png" alt="" style="height: 20px;"></div>
-              <div class="card-back">
-                <p>Focus on strength, stamina & injury prevention.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="col-6 col-md-6">
-            <div class="join-card">
-              <div class="card-front">Experienced Runners <img src="images/drop.png" alt="" style="height: 20px;"></div>
-              <div class="card-back">
-                <p>Sharpen race performance & achieve new goals.</p>
-              </div>
-            </div>
+          <div class="gallery-actions">
+            <button type="button" class="btn-hejje btn-hejje-outline-dark" id="toggle-gallery-btn" aria-expanded="false">
+              <span>Show More</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
           </div>
         </div>
       </div>
+    </section>
+  </main>
 
-      <!-- Right Column: Image -->
-      <div class="col-12 col-lg-5 text-center">
-        <img src="images/join-us.jpg" alt="Running Group" class="img-fluid rounded-4 shadow join-img">
-      </div>
+  <!-- Lightbox Modal for Gallery -->
+  <div class="hejje-lightbox" id="hejje-lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo preview">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <img src="" alt="" id="lightbox-img">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
     </div>
   </div>
-</section>
-<!-- END: WHO CAN JOIN SECTION -->
- <section class="train-distances-section">
-  <div class="container py-5">
-    <h2 class="section-title text-center mb-5">
-      Distances we train for <i class="fa-solid fa-shoe-prints text-dark align-middle ms-2"></i>
-    </h2>
 
-    <div class="row align-items-center g-4">
-      <!-- Left: Runner Image -->
-      <div class="col-lg-5 col-md-12">
-        <div class="train-image" style="background-image: url('images/runner.jpg');"></div>
-      </div>
-
-      <!-- Right: Training Distance Cards -->
-      <div class="col-lg-7 col-md-12">
-        <div class="train-grid">
-          <div class="train-card">
-            <h5>Walk/Jog Wellness</h5>
-            <p>Structured plans for beginners to start their movement journey.</p>
-          </div>
-          <div class="train-card">
-            <h5>5K</h5>
-            <p>Build endurance and consistency to complete your first 5K.</p>
-          </div>
-          <div class="train-card">
-            <h5>10K</h5>
-            <p>Transition from casual jogger to confident runner.</p>
-          </div>
-          <div class="train-card">
-            <h5>Half Marathon</h5>
-            <p>Structured strength and mileage for 21.1 KM success.</p>
-          </div>
-          <div class="train-card">
-            <h5>Full Marathon</h5>
-            <p>Comprehensive plans to help you conquer 41.195 KM sustainably.</p>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="The HEJJE Run Club Logo">
+          <div>
+            <p class="footer-brand-title">The HEJJE Run Club</p>
+            <p class="footer-brand-sub">A way of life, any age, any pace.</p>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="coach-cert-section text-center position-relative">
-  <!-- Background icons -->
-  <i class="fa-solid fa-shuffle icon-left" aria-hidden="true"></i>
-  <i class="fa-solid fa-chart-line icon-right" aria-hidden="true"></i>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="index.html">Home</a>
+          <a href="about-us.html">About</a>
+          <a href="#runs-and-coffee">Runs &amp; Coffee</a>
+          <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" rel="noopener noreferrer">Register</a>
+          <a href="https://wa.me/919980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" rel="noopener noreferrer">Contact</a>
+        </nav>
 
-  <div class="container py-5 position-relative">
-    <h2 class="cert-title mb-4">UESCA Certified Running Coach</h2>
-
-    <div class="cert-logo-box mx-auto mb-4">
-      <img src="images/uesca.png" alt="UESCA Certified Logo" class="cert-logo img-fluid">
-    </div>
-
-    <p class="cert-text mb-4 mx-auto">
-      Every HEJJE training plan is guided by a <strong>UESCA Certified Running Coach</strong> —
-      bringing evidence-based training methods, personalized guidance, and safe progression to every runner.
-    </p>
-
-    <a href="https://uesca.com/coach-directory/entry/8671/" class="btn btn-cert">Learn More</a>
-  </div>
-</section>
-
-<section class="training-structure-section" id="train">
-  <div class="container py-5">
-    <h2 class="training-title text-center mb-5">Training Structure <i class="fa-solid fa-shoe-prints text-dark align-middle ms-2"></i></h2>
-
-    <!-- Tabs -->
-    <div class="tab-buttons d-flex justify-content-center flex-wrap mb-4">
-      <button class="tab-btn active" data-tab="weekly">Weekly Structure</button>
-      <button class="tab-btn" data-tab="cycle">3-Phase Training Cycle</button>
-    </div>
-
-    <!-- Tab Contents -->
-    <div class="tab-content active" id="weekly">
-      <div class="tab-box">
-        <h5 class="tab-subtitle">📅 Weekly Structure</h5>
-        <ul class="structure-list">
-          <li><strong>Mon:</strong> Easy walk/run or Threshold Run</li>
-          <li><strong>Tue, Thu, Fri:</strong> Strength training (3 sessions/week)</li>
-          <li><strong>Wed:</strong> Intervals / Speed workouts</li>
-          <li><strong>Sat:</strong> Long run (key endurance builder)</li>
-          <li><strong>Sun:</strong> Recovery, mobility, swimming/cycling, yoga or break day</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tab-content" id="cycle">
-      <div class="tab-box">
-        <h5 class="tab-subtitle">🔁 3-Phase Training Cycle</h5>
-        <p>We train with purpose, not pressure. Each program follows a 3-phase cycle:</p>
-        <ol class="structure-list">
-          <li><strong>Base Building:</strong> Endurance, aerobic strength, injury resistance</li>
-          <li><strong>Intensification:</strong> Speed, intervals, fartlek, long runs</li>
-          <li><strong>Tapering:</strong> Recovery, freshness, race readiness</li>
-        </ol>
-        <p>Every cycle ends with a <em>fun workout</em> (props, ladders, cones) to celebrate progress.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="next-steps-section text-center">
-  <div class="container py-5">
-    <h2 class="steps-title mb-2">Next Steps</h2>
-    <p class="steps-subtitle mb-5">Here’s how to get started with <strong>The HEJJE Run Club</strong></p>
-
-    <div class="row justify-content-center g-5">
-      <div class="col-6 col-md-4 col-lg-2 step-item">
-        <span class="step-number">1</span>
-        <h5 class="step-heading">Fill the Form</h5>
-        <p>Complete registration </p>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2 step-item">
-        <span class="step-number">2</span>
-        <h5 class="step-heading">Talk to Coach</h5>
-        <p>Finalize your plan & structure </p>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2 step-item">
-        <span class="step-number">3</span>
-        <h5 class="step-heading">Join the Group</h5>
-        <p>Get added to the HEJJE WhatsApp </p>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2 step-item">
-        <span class="step-number">4</span>
-        <h5 class="step-heading">Weekly Schedule</h5>
-        <p>Receive weekly training </p>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2 step-item">
-        <span class="step-number">5</span>
-        <h5 class="step-heading">Join Runs</h5>
-        <p>Weekend runs & tribe sessions </p>
-      </div>
-    </div>
-
-    <div class="mt-5">
-      <a href="https://forms.gle/jdA9u114ZN38GYMt8" target="_blank" class="btn btn-steps">Join Now</a>
-    </div>
-  </div>
-</section>
-
-<section class="program-options-section text-center">
-  <div class="container py-5">
-    <h2 class="program-title mb-3">Program Options</h2>
-    <p class="program-subtitle mb-5">
-      We offer <strong>3 formats</strong> based on your goals:
-    </p>
-
-    <div class="row justify-content-center g-4">
-      <!-- Card 1 -->
-      <div class="col-md-4">
-        <div class="program-card">
-          <div class="program-card-body">
-            <!-- Icon -->
-            <div class="program-icon"><img src="images/tribe.png" alt=""></div>
-            <h3 class="program-card-title">Event-based Training</h3>
-            <h6 class="program-duration">(3 Months)</h6>
-            <p class="program-description">
-              Prepare for <strong>10K</strong> or <strong>Half Marathon</strong> events with structured short-term programs that build pace, strength & race confidence.
-            </p>
-          </div>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/thehejjerunclub/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/919980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:thehejjerunclub@gmail.com" class="social-pill" aria-label="Email The HEJJE Run Club">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="col-md-4">
-        <div class="program-card">
-          <div class="program-card-body">
-            <div class="program-icon"><img src="images/semi.png" alt=""></div>
-            <h3 class="program-card-title">Semi-Annual Plan</h3>
-            <h6 class="program-duration">(6 Months)</h6>
-            <p class="program-description">
-              Focus on <strong>steady growth</strong> & consistent performance. Ideal for runners who want progress with balance between strength & endurance.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3 -->
-      <div class="col-md-4">
-        <div class="program-card">
-          <div class="program-card-body">
-            <div class="program-icon"><img src="images/full.png" alt=""></div>
-            <h3 class="program-card-title">Annual Wellness</h3>
-            <h6 class="program-duration">(12 Months)</h6>
-            <p class="program-description">
-              Build <strong>long-term fitness</strong> & running lifestyle — sustainable habits, strength, and tribe for holistic well-being.
-            </p>
-          </div>
-        </div>
+      <div class="footer-bottom">
+        <span>© 2025 The HEJJE Run Club. All Rights Reserved.</span>
+        <span>thehejjerunclub@gmail.com</span>
       </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-
-<!-- === FAQ SECTION === -->
-<section class="faq-section text-center">
-  <div class="container py-5">
-    <h2 class="faq-title mb-4">Frequently Asked Questions <i class="fa-solid fa-shoe-prints text-dark align-middle ms-2"></i></h2>
-
-    <div class="faq-container mx-auto text-start">
-      <div class="faq-item">
-        <h5 class="faq-question">Do I need to be an experienced runner?</h5>
-        <p class="faq-answer">
-          Not at all! HEJJE welcomes all — from first-time walkers to seasoned marathoners. We start from your current level and build gradually.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h5 class="faq-question">How are the training plans shared?</h5>
-        <p class="faq-answer">
-          Weekly schedules and strength routines are shared directly on our WhatsApp group, along with guidance and check-ins.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h5 class="faq-question">Where do the runs take place?</h5>
-        <p class="faq-answer">
-          Group runs are usually held at scenic, safe routes across the city — mostly early mornings on weekends.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h5 class="faq-question">Is there a membership fee?</h5>
-        <p class="faq-answer">
-          Yes, based on your chosen program format (3, 6, or 12 months). You’ll get all details during your initial coach discussion.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- === FOOTER SECTION === -->
-<footer class="hejje-footer text-center">
-  <div class="container py-4">
-    <h4 class="footer-logo mb-3"><img src="images/logo.png" alt="" style="height: 100px;"></h4>
-
-    <div class="footer-social mb-3">
-      <a href="https://www.instagram.com/thehejjerunclub/" target="_blank" class="footer-icon">
-        <i class="fab fa-instagram"></i>
-      </a>
-      <a href="https://wa.me/9980182813?text=Hey%20👋%20I'm%20interested%20in%20joining%20HEJJE!" target="_blank" class="footer-icon">
-        <i class="fab fa-whatsapp"></i>
-      </a>
-      <a href="mailto:thehejjerunclub@gmail.com" class="footer-icon">
-        <i class="fas fa-envelope"></i>
-      </a>
-    </div>
-
-    <p class="footer-text mb-0">
-      © 2025 The HEJJE Run Club. All Rights Reserved.
-    </p>
-  </div>
-</footer>
-
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="index.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
